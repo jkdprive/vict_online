@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VICTORION – webovú stránku pre vás pripravujeme.">
+  <meta name="theme-color" content="#111b29">
+  <title>VICTORION | Web pripravujeme</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #111b29;
+      --foreground: #f3f1ec;
+      --muted: #bec5cc;
+      --accent: #c3ad82;
+      --rule: rgba(215, 223, 231, .17);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      flex: 1;
+      min-height: 410px;
+      display: grid;
+      place-items: center;
+      padding: 82px 24px;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 30%, #243445 0%, #14202e 44%, #111b29 78%);
+    }
+    main::after {
+      content: "";
+      position: absolute;
+      inset: 20px;
+      border: 1px solid rgba(208, 221, 233, .055);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .hero {
+      max-width: 860px;
+      width: 100%;
+      padding-block: 36px;
+      text-align: center;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.4rem, 8.6vw, 6.8rem);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: .12em;
+      margin: 0;
+      padding-left: .12em;
+      color: var(--foreground);
+    }
+    .line {
+      width: 56px;
+      height: 1px;
+      margin: 30px auto 23px;
+      background: var(--accent);
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: clamp(.98rem, 2vw, 1.12rem);
+      font-weight: 400;
+      letter-spacing: .055em;
+      line-height: 1.6;
+      margin: 0;
+    }
+    @media (max-width: 620px) {
+      main { min-height: 330px; padding: 70px 20px; }
+      main::after { inset: 12px; }
+      h1 { font-size: clamp(2.1rem, 9.2vw, 3.8rem); letter-spacing: .08em; padding-left: .08em; }
+      .line { margin-block: 23px 18px; }
+      .hero p { letter-spacing: .02em; }
+
+
+
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <h1>VICTORION</h1>
+      <div class="line" aria-hidden="true"></div>
+      <p>Našu webovú stránku pre vás pripravujeme.</p>
+    </div>
+  </main>
+</body>
+</html>
